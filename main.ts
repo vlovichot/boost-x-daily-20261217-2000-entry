@@ -1,6 +1,7 @@
 // Goose Jetty Ledger: hands in four quote posts for the daily boost bounty.
 // The program validates POSTS.json (1-4 distinct x.com status URLs from one
-// handle) and copies it, plus a small deterministic summary, to the output
+// handle) and copies it, plus a small deterministic summary (ids sorted
+// numerically), to the output
 // directory. It uses only the Node standard library and no network.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
